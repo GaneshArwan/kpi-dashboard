@@ -2,7 +2,7 @@ google_api_python_client==2.204.1
 gspread==6.2.1
 gspread_dataframe==4.0.0
 numpy==2.5.5
-pandas==2.2.2
+pandas==3.1.2
 plotly==6.0.1
 protobuf==5.29.6 
 st_pages==1.0.1
