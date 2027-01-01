@@ -1,11 +1,11 @@
 google_api_python_client==2.204.1
 gspread==6.2.1
 gspread_dataframe==4.0.0
-numpy==2.5.5
+numpy==2.6.0
 pandas==3.1.2
 plotly==6.0.1
 protobuf==7.37.1 
 st_pages==1.0.1
 streamlit_shadcn_ui==1.6.0
-holidays==0.110
-streamlit==1.68.0
+holidays==0.111
+streamlit==1.69.0
